@@ -49,7 +49,7 @@
     // "ghcr.io/devcontainers/features/go:1": {
     //   "version": "latest"
     // },
-    "ghcr.io/coder/devcontainer-features/code-server:1": {
+    "ghcr.io/coder/devcontainer-features/code-server:2": {
       "appName": "Diploi",
       "disableWorkspaceTrust": "true",
       "disableGettingStartedOverride": "true",
